@@ -1,4 +1,4 @@
-# WebScanner Pro
+# Automated Security Assessment Tool
 
 Advanced Web Vulnerability Scanner & Security Assessment Tool with real-time scanning and comprehensive reporting.
 
@@ -21,8 +21,8 @@ Advanced Web Vulnerability Scanner & Security Assessment Tool with real-time sca
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/webscanner-pro.git
-cd webscanner-pro
+git clone https://github.com/SamyakBhongade/Automated-Security-Assessment-Tool.git
+cd Automated-Security-Assessment-Tool
 ```
 
 2. Start the application:
@@ -63,23 +63,28 @@ docker-compose up --build
 ## Project Structure
 
 ```
-webscanner-pro/
-├── webscanner/
-│   ├── backend/
-│   │   ├── app/
-│   │   │   ├── main.py
-│   │   │   ├── report_template.html
-│   │   │   └── requirements.txt
-│   │   └── Dockerfile
-│   └── frontend/
-│       ├── src/
-│       │   ├── App.jsx
-│       │   ├── api.js
-│       │   ├── index.css
-│       │   └── main.jsx
-│       ├── package.json
-│       └── vite.config.js
+automated-security-assessment-tool/
+├── backend/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── report_template.html
+│   │   └── requirements.txt
+│   └── Dockerfile
+├── frontend/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── api.js
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── package.json
+│   └── vite.config.js
+├── docs/
+│   ├── INSTALLATION.md
+│   └── API.md
+├── screenshots/
 ├── docker-compose.yml
+├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
@@ -90,6 +95,11 @@ webscanner-pro/
 - `POST /stop/{job_id}` - Stop running scan
 - `GET /download-pdf/{job_id}` - Download report
 - `GET /files/{job_id}/results.json` - Get scan results
+
+## Documentation
+
+- [Installation Guide](docs/INSTALLATION.md)
+- [API Documentation](docs/API.md)
 
 ## Security Notice
 

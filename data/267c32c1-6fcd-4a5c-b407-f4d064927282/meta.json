@@ -1,7 +1,0 @@
-{
-  "id": "267c32c1-6fcd-4a5c-b407-f4d064927282",
-  "target": "httpbin.org",
-  "status": "running",
-  "start": 1758092476.0338528,
-  "progress": "nmap"
-}

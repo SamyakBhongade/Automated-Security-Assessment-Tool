@@ -48,6 +48,12 @@ venv/
 pip-log.txt
 pip-delete-this-directory.txt
 
-# Scan results
+# Scan results and data
 scan_results/
 reports/
+data/
+*.html
+
+# Temporary files
+temp/
+tmp/

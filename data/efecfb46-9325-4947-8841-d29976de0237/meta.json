@@ -1,7 +1,0 @@
-{
-  "id": "efecfb46-9325-4947-8841-d29976de0237",
-  "target": "httpbin.org",
-  "status": "running",
-  "start": 1758093111.96255,
-  "progress": "dirb"
-}

@@ -1,6 +1,6 @@
 services:
   backend:
-    build: ./webscanner/backend
+    build: ./backend
     container_name: webscanner-backend
     ports:
       - "8080:8000"
@@ -10,7 +10,7 @@ services:
       - DATA_DIR=/data
 
   frontend:
-    build: ./webscanner/frontend
+    build: ./frontend
     container_name: webscanner-frontend
     ports:
       - "5173:5173"

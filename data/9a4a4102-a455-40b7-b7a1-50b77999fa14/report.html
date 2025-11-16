@@ -1,0 +1,179 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Security Scan Report - zcoer.in</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+      line-height: 1.6; color: #333; background: #f8f9fa; padding: 20px;
+    }
+    .container {
+      max-width: 1000px; margin: 0 auto; background: white;
+      border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); overflow: hidden;
+    }
+    .header {
+      background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+      color: white; padding: 30px; text-align: center;
+    }
+    .header h1 { font-size: 2rem; margin-bottom: 10px; }
+    .target { font-size: 1.2rem; background: rgba(255,255,255,0.1);
+      padding: 8px 16px; border-radius: 20px; display: inline-block; margin: 10px 0; }
+    .meta { background: #e9ecef; padding: 15px 30px; font-size: 0.9rem;
+      color: #6c757d; display: flex; justify-content: space-between; flex-wrap: wrap; }
+    .content { padding: 30px; }
+    .section { margin-bottom: 30px; border: 1px solid #dee2e6;
+      border-radius: 8px; overflow: hidden; }
+    .section-header { background: #f8f9fa; padding: 15px 20px;
+      border-bottom: 1px solid #dee2e6; }
+    .section-header h2 { color: #495057; font-size: 1.3rem; }
+    .section-content { padding: 20px; }
+    .success { color: #28a745; font-weight: 600; }
+    .error { color: #dc3545; font-weight: 600; }
+    .dns-list { list-style: none; }
+    .dns-item { background: #e8f5e8; padding: 10px 15px; margin: 5px 0;
+      border-radius: 6px; border-left: 4px solid #28a745; }
+    .whois-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px; }
+    .whois-item { background: #f8f9fa; padding: 12px; border-radius: 6px;
+      border: 1px solid #dee2e6; }
+    .whois-label { font-size: 0.85rem; color: #6c757d; text-transform: uppercase;
+      letter-spacing: 0.5px; margin-bottom: 4px; }
+    .whois-value { font-weight: 600; color: #212529; }
+    .ports-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px; }
+    .port-item { padding: 12px; border-radius: 6px; border: 1px solid #dee2e6; }
+    .port-open { background: #d4edda; border-color: #c3e6cb; }
+    .port-closed { background: #f8d7da; border-color: #f5c6cb; }
+    .port-number { font-size: 1.1rem; font-weight: 700; }
+    .port-service { color: #6c757d; font-size: 0.9rem; }
+    .error-box { background: #f8d7da; border: 1px solid #f5c6cb;
+      border-radius: 6px; padding: 15px; color: #721c24; }
+    .footer { background: #f8f9fa; padding: 20px 30px; text-align: center;
+      color: #6c757d; font-size: 0.9rem; border-top: 1px solid #dee2e6; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🔍 Security Scan Report</h1>
+      <div class="target">zcoer.in</div>
+    </div>
+    
+    <div class="meta">
+      <div><strong>Job ID:</strong> 9a4a4102-a455-40b7-b7a1-50b77999fa14</div>
+      <div><strong>Generated:</strong> Wed Sep 17 09:06:36 2025</div>
+      <div><strong>Scanner:</strong> WebScanner Pro</div>
+    </div>
+
+    <div class="content">
+      <!-- DNS Section -->
+      <div class="section">
+        <div class="section-header">
+          <h2>🌐 DNS Resolution</h2>
+        </div>
+        <div class="section-content">
+          
+            <div class="success">✅ DNS Resolution Successful</div>
+            <ul class="dns-list">
+              
+                <li class="dns-item">
+                  <strong>IP Address:</strong> 45.80.180.189
+                </li>
+              
+            </ul>
+          
+        </div>
+      </div>
+
+      <!-- WHOIS Section -->
+      <div class="section">
+        <div class="section-header">
+          <h2>📋 WHOIS Information</h2>
+        </div>
+        <div class="section-content">
+          
+            <div class="success">✅ WHOIS Data Available</div>
+            <div class="whois-grid">
+              
+                <div class="whois-item">
+                  <div class="whois-label">Domain Name</div>
+                  <div class="whois-value">zcoer.in</div>
+                </div>
+              
+              
+                <div class="whois-item">
+                  <div class="whois-label">Registrar</div>
+                  <div class="whois-value">GoDaddy</div>
+                </div>
+              
+              
+              
+                <div class="whois-item">
+                  <div class="whois-label">Country</div>
+                  <div class="whois-value">IN</div>
+                </div>
+              
+              
+                <div class="whois-item">
+                  <div class="whois-label">State</div>
+                  <div class="whois-value">Maharashtra</div>
+                </div>
+              
+              
+                <div class="whois-item">
+                  <div class="whois-label">Created</div>
+                  <div class="whois-value">2016-01-29 14:41:58.904000</div>
+                </div>
+              
+              
+                <div class="whois-item">
+                  <div class="whois-label">Expires</div>
+                  <div class="whois-value">2026-01-29 14:41:58.904000</div>
+                </div>
+              
+            </div>
+          
+        </div>
+      </div>
+
+      <!-- Nikto Web Vulnerability Scan Section -->
+      <div class="section">
+        <div class="section-header">
+          <h2>🔍 Web Vulnerability Scan (Nikto)</h2>
+        </div>
+        <div class="section-content">
+          
+            <div class="error-box">
+              <div class="error">❌ Nikto Scan Failed</div>
+              
+            </div>
+          
+        </div>
+      </div>
+
+      <!-- Port Scan Section -->
+      <div class="section">
+        <div class="section-header">
+          <h2>🔌 Port Scan Results</h2>
+        </div>
+        <div class="section-content">
+          
+            <div class="error-box">
+              <div class="error">❌ Port Scan Failed</div>
+              <div style="margin-top: 10px;">Unable to perform port scan on the target.</div>
+            </div>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>🔒 This scan was performed using WebScanner Pro</div>
+      <div style="margin-top: 5px;">Only scan systems you own or have explicit permission to test</div>
+      <div style="margin-top: 5px;">Report generated on Wed Sep 17 09:06:36 2025</div>
+    </div>
+  </div>
+</body>
+</html>

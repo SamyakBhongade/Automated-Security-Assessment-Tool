@@ -1,0 +1,8 @@
+{
+  "id": "a0b122dc-42b3-465e-8904-d9ff292fdb3d",
+  "target": "example.com",
+  "status": "error",
+  "start": 1758176301.64872,
+  "progress": "nmap",
+  "error": "'method' object is not iterable"
+}

@@ -1,0 +1,17 @@
+{
+  "dns_error": "The DNS response does not contain an answer to the question: 45.80.180.189. IN A",
+  "whois": {
+    "status": "ASSIGNED PA",
+    "emails": "['abuse@ripe.net', 'hostmaster@ripe.net', \"'abuse@hostinger.com\"]"
+  },
+  "subdomains": [],
+  "headers": "HTTP/1.1 403 Forbidden\nConnection: Keep-Alive\nKeep-Alive: timeout=5, max=100\nDate: Tue, 16 Sep 2025 15:05:46 GMT\nServer: LiteSpeed\nplatform: hostinger\npanel: hpanel\n\n",
+  "security_headers": {
+    "x-frame-options": false,
+    "x-xss-protection": false,
+    "x-content-type-options": false,
+    "strict-transport-security": false,
+    "content-security-policy": false
+  },
+  "ssl": "CONNECTED(00000003)\n---\nno peer certificate available\n---\nNo client certificate CA names sent\nNegotiated TLS1.3 group: <NULL>\n---\nSSL handshake has read 7 bytes and written 1555 bytes\nVerification: OK\n---\nNew, (NONE), Cipher is (NONE)\nProtocol: TLSv1.3\nThis TLS version forbids renegotiation.\nCompression: NONE\nExpansion: NONE\nNo ALPN negotiated\nEarly data was not sent\nVerify return code: 0 (ok)\n---\n"
+}

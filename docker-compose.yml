@@ -1,0 +1,23 @@
+services:
+  backend:
+    build: ./webscanner/backend
+    container_name: webscanner-backend
+    ports:
+      - "8080:8000"
+    volumes:
+      - ./data:/data
+    environment:
+      - DATA_DIR=/data
+
+  frontend:
+    build: ./webscanner/frontend
+    container_name: webscanner-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+    environment:
+      - VITE_API_URL=http://localhost:8080
+
+volumes:
+  data:

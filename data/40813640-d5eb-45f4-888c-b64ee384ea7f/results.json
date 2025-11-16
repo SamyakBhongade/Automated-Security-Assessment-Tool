@@ -1,0 +1,21 @@
+{
+  "dns": [
+    "45.80.180.189"
+  ],
+  "whois": {
+    "domain_name": "zcoer.in",
+    "registrar": "GoDaddy",
+    "registrar_url": "www.godaddy.com",
+    "creation_date": "2016-01-29 14:41:58.904000",
+    "expiration_date": "2026-01-29 14:41:58.904000",
+    "days_until_expiration": 134,
+    "expiration_status": "Active",
+    "updated_date": "2025-05-31 18:15:56.164000",
+    "country": "IN",
+    "state": "Maharashtra",
+    "name_servers": "['ns71.domaincontrol.com', 'ns40.domaincontrol.com', 'ns39.domaincontrol.com', 'ns72.domaincontrol.com']",
+    "status": "['clientTransferProhibited https://icann.org/epp#clientTransferProhibited', 'clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited', 'clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited', 'clientRenewProhibited https://icann.org/epp#clientRenewProhibited']",
+    "dnssec": "unsigned",
+    "emails": "reg_admin@godaddy.com"
+  }
+}

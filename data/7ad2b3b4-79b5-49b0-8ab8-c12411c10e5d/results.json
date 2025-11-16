@@ -1,0 +1,45 @@
+{
+  "dns": [
+    "45.80.180.189"
+  ],
+  "whois": {
+    "domain_name": "zcoer.in",
+    "registrar": "GoDaddy",
+    "registrar_url": "www.godaddy.com",
+    "creation_date": "2016-01-29 14:41:58.904000",
+    "expiration_date": "2026-01-29 14:41:58.904000",
+    "days_until_expiration": 134,
+    "expiration_status": "Active",
+    "updated_date": "2025-05-31 18:15:56.164000",
+    "country": "IN",
+    "state": "Maharashtra",
+    "name_servers": "['ns71.domaincontrol.com', 'ns40.domaincontrol.com', 'ns39.domaincontrol.com', 'ns72.domaincontrol.com']",
+    "status": "['clientTransferProhibited https://icann.org/epp#clientTransferProhibited', 'clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited', 'clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited', 'clientRenewProhibited https://icann.org/epp#clientRenewProhibited']",
+    "dnssec": "unsigned",
+    "emails": "reg_admin@godaddy.com"
+  },
+  "subdomains": [
+    {
+      "subdomain": "www.zcoer.in",
+      "ips": [
+        "45.80.180.189"
+      ]
+    },
+    {
+      "subdomain": "ftp.zcoer.in",
+      "ips": [
+        "45.80.180.189"
+      ]
+    }
+  ],
+  "headers": "HTTP/1.1 301 Moved Permanently\nConnection: Keep-Alive\nKeep-Alive: timeout=5, max=100\nDate: Wed, 17 Sep 2025 09:32:33 GMT\nServer: LiteSpeed\nLocation: https://zcoer.in/\nplatform: hostinger\npanel: hpanel\nContent-Security-Policy: upgrade-insecure-requests\n\n",
+  "security_headers": {
+    "x-frame-options": false,
+    "x-xss-protection": false,
+    "x-content-type-options": false,
+    "strict-transport-security": false,
+    "content-security-policy": true
+  },
+  "ssl": "CONNECTED(00000003)\n---\nCertificate chain\n 0 s:CN=zcoer.in\n   i:C=US, O=Let's Encrypt, CN=R11\n   a:PKEY: RSA, 4096 (bit); sigalg: sha256WithRSAEncryption\n   v:NotBefore: Jul 22 07:31:34 2025 GMT; NotAfter: Oct 20 07:31:33 2025 GMT\n 1 s:C=US, O=Let's Encrypt, CN=R11\n   i:C=US, O=Internet Security Research Group, CN=ISRG Root X1\n   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption\n   v:NotBefore: Mar 13 00:00:00 2024 GMT; NotAfter: Mar 12 23:59:59 2027 GMT\n---\nServer certificate\n-----BEGIN CERTIFICATE-----\nMIIF+DCCBOCgAwIBAgISBTCwArjRzpbUWcIK64Y+OBckMA0GCSqGSIb3DQEBCwUA\nMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQD\nEwNSMTEwHhcNMjUwNzIyMDczMTM0WhcNMjUxMDIwMDczMTMzWjATMREwDwYDVQQD\nEwh6Y29lci5pbjCCAiIwDQYJKoZIhvcNAQEBBQADggIPADCCAgoCggIBALclQeWA\nq7dej66MRFzO03XTKfPkOSJj99LJN1I2Moh+qPWa81Q7bxtvAz9VGSPjpPRIfZsl\nFXWPPCHR9esXCHERNPaYRxku0cgIYyUvAKLRqP7TeFUy7K1xlDc6HPTINLClkkWF\nJd43Rmj1Qdfjqdl7pvV7orVL266aFK8jxkip1frM746S7LlDCHAQ+pfIq832O3FJ\nnOxTTDx2ASBg7tOla07gGkn7yafGyVrsRtHp4iY7CQ3bpZmcZJTETZghJjWmHM0S\n/+d9GyHRrFCPTgWByK8QnK/GeOMc35rQXLUSMyvVxdBSSUX9J3Vu167LY7vRDNaT\n3OUJvRsUaUjI1vs+aoRPKfv/jryInMeqaDYyN7sfXPg6D0w7orP063gmKmrDqjf+\nFLm8Rsn7z1f2XCddMNqTXfy0vjpn52r23bIN2j0m5ZbG+kheTC784vuqbnDbdBNS\ncI2geiRQp5xz/mq6KzAQNDa+JcK6IjZ0Nm7DOruOSHNbfrj280hUKsoUWnh7lMt/\nxTQGq1w7aqVQaMHCxRIsh7jIUvUatuIvZ9OX5s1Jes6cZs4pLvflLhUqhLUGPdRv\nkhYWY1DyVQCvODapf4DNJrheCbIfwdhtot4D8C9tLjQnrTvn5WlJHRn4DX7dKzeJ\nedbnEhCd3uoIULn7M3Bxm/gUlC0cJzPagZ6dAgMBAAGjggIkMIICIDAOBgNVHQ8B\nAf8EBAMCBaAwHQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMAwGA1UdEwEB\n/wQCMAAwHQYDVR0OBBYEFNDQAqCrfRDoB3f5azJIAqH+H43LMB8GA1UdIwQYMBaA\nFMXPRqTq9MPAemyVxC2wXpIvJuO5MDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcw\nAoYXaHR0cDovL3IxMS5pLmxlbmNyLm9yZy8wIQYDVR0RBBowGIIMd3d3Lnpjb2Vy\nLmluggh6Y29lci5pbjATBgNVHSAEDDAKMAgGBmeBDAECATAuBgNVHR8EJzAlMCOg\nIaAfhh1odHRwOi8vcjExLmMubGVuY3Iub3JnLzM3LmNybDCCAQIGCisGAQQB1nkC\nBAIEgfMEgfAA7gB1AA3h8jAr0w3BQGISCepVLvxHdHyx1+kw7w5CHrR+Tqo0AAAB\nmDFBEg4AAAQDAEYwRAIgPfpVHIQAYnCqM7Ww2/dT5ysip7sdzkOEmg9gTN8dqrMC\nIGjjKZc5KDLhEotqgtwqpxK2k7DydyOub4SJf9JffHAjAHUA3dzKNJXX4RYF55Uy\n+sef+D0cUN/bADoUEnYKLKy7yCoAAAGYMUESkQAABAMARjBEAiAPoW2CPqHxouUs\nsfCiLw2UPINdULQ50qgB8auiHHJYgQIgW4nuAhSJJdWGVla3+QUX3aTbcyjc4zsX\nRlE1B4txZKIwDQYJKoZIhvcNAQELBQADggEBAIgES0NckqBbaO5cZ1w2B1OCAkCS\nRyFabtqOVGhWGrjKCEs1fC9/vNr/CYUdAsbi6EqbJn5fBe449ZTTaXA1N5XScqS8\nWQFo428/t8tNWL8SbHjtrFPw76cg6tEUVMWxKB4d5ab+/AsOokHIZQD5AWkblu3R\n2IL1jCaXyNP6+u6TBwvyFQsJnRkRsTOq6fx8nLXHiX61Zsa06Whpzd6zmBN+iq1q\nUDuPK1xtuejbGkvlRQZXbJZWkADZDKrlQTmd1TWhbeAs+L51UMnpms/ay9f+EiD0\niEGwJXnmIAwgYTedNm56Cd68X+tPP3wiufOq6SlbUhUCLGPTMCZYciB4t/E=\n-----END CERTIFICATE-----\nsubject=CN=zcoer.in\nissuer=C=US, O=Let's Encrypt, CN=R11\n---\nNo client certificate CA names sent\nPeer signing digest: SHA256\nPeer signature type: rsa_pss_rsae_sha256\nPeer Temp Key: X25519, 253 bits\n---\nSSL handshake has read 3573 bytes and written 1630 bytes\nVerification: OK\n---\nNew, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384\nProtocol: TLSv1.3\nServer public key is 4096 bit\nThis TLS version forbids renegotiation.\nCompression: NONE\nExpansion: NONE\nNo ALPN negotiated\nEarly data was not sent\nVerify return code: 0 (ok)\n---\n",
+  "dirb_error": "Command '['dirb', 'http://zcoer.in', '-w', '-S', '-r']' timed out after 180 seconds"
+}

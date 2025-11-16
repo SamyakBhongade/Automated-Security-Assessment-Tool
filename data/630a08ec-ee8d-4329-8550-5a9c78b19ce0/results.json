@@ -1,0 +1,69 @@
+{
+  "dns": [
+    "142.251.223.206"
+  ],
+  "whois": {
+    "domain_name": "GOOGLE.COM",
+    "registrar": "MarkMonitor, Inc.",
+    "registrar_url": "http://www.markmonitor.com",
+    "creation_date": "1997-09-15 04:00:00",
+    "expiration_date": "2028-09-14 04:00:00",
+    "days_until_expiration": 1092,
+    "expiration_status": "Active",
+    "updated_date": "2019-09-09 15:39:04",
+    "organization": "Google LLC",
+    "country": "US",
+    "name_servers": "['NS1.GOOGLE.COM', 'NS2.GOOGLE.COM', 'NS3.GOOGLE.COM', 'NS4.GOOGLE.COM']",
+    "status": "['clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited', 'clientTransferProhibited https://icann.org/epp#clientTransferProhibited', 'clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited', 'serverDeleteProhibited https://icann.org/epp#serverDeleteProhibited', 'serverTransferProhibited https://icann.org/epp#serverTransferProhibited', 'serverUpdateProhibited https://icann.org/epp#serverUpdateProhibited', 'clientUpdateProhibited (https://www.icann.org/epp#clientUpdateProhibited)', 'clientTransferProhibited (https://www.icann.org/epp#clientTransferProhibited)', 'clientDeleteProhibited (https://www.icann.org/epp#clientDeleteProhibited)', 'serverUpdateProhibited (https://www.icann.org/epp#serverUpdateProhibited)', 'serverTransferProhibited (https://www.icann.org/epp#serverTransferProhibited)', 'serverDeleteProhibited (https://www.icann.org/epp#serverDeleteProhibited)']",
+    "dnssec": "unsigned",
+    "emails": "['abusecomplaints@markmonitor.com', 'whoisrequest@markmonitor.com']"
+  },
+  "subdomains": [
+    {
+      "subdomain": "www.google.com",
+      "ips": [
+        "142.250.77.36"
+      ]
+    },
+    {
+      "subdomain": "mail.google.com",
+      "ips": [
+        "142.250.67.197"
+      ]
+    },
+    {
+      "subdomain": "admin.google.com",
+      "ips": [
+        "142.250.193.110"
+      ]
+    },
+    {
+      "subdomain": "api.google.com",
+      "ips": [
+        "142.250.183.68"
+      ]
+    },
+    {
+      "subdomain": "blog.google.com",
+      "ips": [
+        "172.217.26.105"
+      ]
+    },
+    {
+      "subdomain": "shop.google.com",
+      "ips": [
+        "172.253.118.92"
+      ]
+    }
+  ],
+  "headers": "HTTP/1.1 301 Moved Permanently\nLocation: http://www.google.com/\nContent-Type: text/html; charset=UTF-8\nContent-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-NhS1ceqtQMrjSGrHq3yqbA' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nDate: Wed, 17 Sep 2025 09:03:47 GMT\nExpires: Fri, 17 Oct 2025 09:03:47 GMT\nCache-Control: public, max-age=2592000\nServer: gws\nContent-Length: 219\nX-XSS-Protection: 0\nX-Frame-Options: SAMEORIGIN\n\n",
+  "security_headers": {
+    "x-frame-options": true,
+    "x-xss-protection": true,
+    "x-content-type-options": false,
+    "strict-transport-security": false,
+    "content-security-policy": true
+  },
+  "ssl": "CONNECTED(00000003)\n---\nCertificate chain\n 0 s:CN=*.google.com\n   i:C=US, O=Google Trust Services, CN=WR2\n   a:PKEY: EC, (prime256v1); sigalg: sha256WithRSAEncryption\n   v:NotBefore: Aug 25 08:39:47 2025 GMT; NotAfter: Nov 17 08:39:46 2025 GMT\n 1 s:C=US, O=Google Trust Services, CN=WR2\n   i:C=US, O=Google Trust Services LLC, CN=GTS Root R1\n   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption\n   v:NotBefore: Dec 13 09:00:00 2023 GMT; NotAfter: Feb 20 14:00:00 2029 GMT\n 2 s:C=US, O=Google Trust Services LLC, CN=GTS Root R1\n   i:C=BE, O=GlobalSign nv-sa, OU=Root CA, CN=GlobalSign Root CA\n   a:PKEY: RSA, 4096 (bit); sigalg: sha256WithRSAEncryption\n   v:NotBefore: Jun 19 00:00:42 2020 GMT; NotAfter: Jan 28 00:00:42 2028 GMT\n---\nServer certificate\n-----BEGIN CERTIFICATE-----\nMIIOLTCCDRWgAwIBAgIRAMIyc/FF9h5XEA5l0W2rtV4wDQYJKoZIhvcNAQELBQAw\nOzELMAkGA1UEBhMCVVMxHjAcBgNVBAoTFUdvb2dsZSBUcnVzdCBTZXJ2aWNlczEM\nMAoGA1UEAxMDV1IyMB4XDTI1MDgyNTA4Mzk0N1oXDTI1MTExNzA4Mzk0NlowFzEV\nMBMGA1UEAwwMKi5nb29nbGUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE\nbdB9eTukU6bmxkFKMQ+FsE7LUCaN9noLbp9inYAVnuFQRyoERjh0Fxz/sgTK7hOd\npRy4tgpIXmS5W+ltStkuQaOCDBkwggwVMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUE\nDDAKBggrBgEFBQcDATAMBgNVHRMBAf8EAjAAMB0GA1UdDgQWBBTODD5H/3x1WLyM\nFQ5YXGnTIFRF/zAfBgNVHSMEGDAWgBTeGx7teRXUPjckwyG77DQ5bUKyMDBYBggr\nBgEFBQcBAQRMMEowIQYIKwYBBQUHMAGGFWh0dHA6Ly9vLnBraS5nb29nL3dyMjAl\nBggrBgEFBQcwAoYZaHR0cDovL2kucGtpLmdvb2cvd3IyLmNydDCCCfAGA1UdEQSC\nCecwggnjggwqLmdvb2dsZS5jb22CFiouYXBwZW5naW5lLmdvb2dsZS5jb22CCSou\nYmRuLmRldoIVKi5vcmlnaW4tdGVzdC5iZG4uZGV2ghIqLmNsb3VkLmdvb2dsZS5j\nb22CGCouY3Jvd2Rzb3VyY2UuZ29vZ2xlLmNvbYIYKi5kYXRhY29tcHV0ZS5nb29n\nbGUuY29tggsqLmdvb2dsZS5jYYILKi5nb29nbGUuY2yCDiouZ29vZ2xlLmNvLmlu\ngg4qLmdvb2dsZS5jby5qcIIOKi5nb29nbGUuY28udWuCDyouZ29vZ2xlLmNvbS5h\ncoIPKi5nb29nbGUuY29tLmF1gg8qLmdvb2dsZS5jb20uYnKCDyouZ29vZ2xlLmNv\nbS5jb4IPKi5nb29nbGUuY29tLm14gg8qLmdvb2dsZS5jb20udHKCDyouZ29vZ2xl\nLmNvbS52boILKi5nb29nbGUuZGWCCyouZ29vZ2xlLmVzggsqLmdvb2dsZS5mcoIL\nKi5nb29nbGUuaHWCCyouZ29vZ2xlLml0ggsqLmdvb2dsZS5ubIILKi5nb29nbGUu\ncGyCCyouZ29vZ2xlLnB0gg8qLmdvb2dsZWFwaXMuY26CESouZ29vZ2xldmlkZW8u\nY29tggwqLmdzdGF0aWMuY26CECouZ3N0YXRpYy1jbi5jb22CD2dvb2dsZWNuYXBw\ncy5jboIRKi5nb29nbGVjbmFwcHMuY26CEWdvb2dsZWFwcHMtY24uY29tghMqLmdv\nb2dsZWFwcHMtY24uY29tggxna2VjbmFwcHMuY26CDiouZ2tlY25hcHBzLmNughJn\nb29nbGVkb3dubG9hZHMuY26CFCouZ29vZ2xlZG93bmxvYWRzLmNughByZWNhcHRj\naGEubmV0LmNughIqLnJlY2FwdGNoYS5uZXQuY26CEHJlY2FwdGNoYS1jbi5uZXSC\nEioucmVjYXB0Y2hhLWNuLm5ldIILd2lkZXZpbmUuY26CDSoud2lkZXZpbmUuY26C\nEWFtcHByb2plY3Qub3JnLmNughMqLmFtcHByb2plY3Qub3JnLmNughFhbXBwcm9q\nZWN0Lm5ldC5jboITKi5hbXBwcm9qZWN0Lm5ldC5jboIXZ29vZ2xlLWFuYWx5dGlj\ncy1jbi5jb22CGSouZ29vZ2xlLWFuYWx5dGljcy1jbi5jb22CF2dvb2dsZWFkc2Vy\ndmljZXMtY24uY29tghkqLmdvb2dsZWFkc2VydmljZXMtY24uY29tghFnb29nbGV2\nYWRzLWNuLmNvbYITKi5nb29nbGV2YWRzLWNuLmNvbYIRZ29vZ2xlYXBpcy1jbi5j\nb22CEyouZ29vZ2xlYXBpcy1jbi5jb22CFWdvb2dsZW9wdGltaXplLWNuLmNvbYIX\nKi5nb29nbGVvcHRpbWl6ZS1jbi5jb22CEmRvdWJsZWNsaWNrLWNuLm5ldIIUKi5k\nb3VibGVjbGljay1jbi5uZXSCGCouZmxzLmRvdWJsZWNsaWNrLWNuLm5ldIIWKi5n\nLmRvdWJsZWNsaWNrLWNuLm5ldIIOZG91YmxlY2xpY2suY26CECouZG91YmxlY2xp\nY2suY26CFCouZmxzLmRvdWJsZWNsaWNrLmNughIqLmcuZG91YmxlY2xpY2suY26C\nEWRhcnRzZWFyY2gtY24ubmV0ghMqLmRhcnRzZWFyY2gtY24ubmV0gh1nb29nbGV0\ncmF2ZWxhZHNlcnZpY2VzLWNuLmNvbYIfKi5nb29nbGV0cmF2ZWxhZHNlcnZpY2Vz\nLWNuLmNvbYIYZ29vZ2xldGFnc2VydmljZXMtY24uY29tghoqLmdvb2dsZXRhZ3Nl\ncnZpY2VzLWNuLmNvbYIXZ29vZ2xldGFnbWFuYWdlci1jbi5jb22CGSouZ29vZ2xl\ndGFnbWFuYWdlci1jbi5jb22CGGdvb2dsZXN5bmRpY2F0aW9uLWNuLmNvbYIaKi5n\nb29nbGVzeW5kaWNhdGlvbi1jbi5jb22CJCouc2FmZWZyYW1lLmdvb2dsZXN5bmRp\nY2F0aW9uLWNuLmNvbYIWYXBwLW1lYXN1cmVtZW50LWNuLmNvbYIYKi5hcHAtbWVh\nc3VyZW1lbnQtY24uY29tggtndnQxLWNuLmNvbYINKi5ndnQxLWNuLmNvbYILZ3Z0\nMi1jbi5jb22CDSouZ3Z0Mi1jbi5jb22CCzJtZG4tY24ubmV0gg0qLjJtZG4tY24u\nbmV0ghRnb29nbGVmbGlnaHRzLWNuLm5ldIIWKi5nb29nbGVmbGlnaHRzLWNuLm5l\ndIIMYWRtb2ItY24uY29tgg4qLmFkbW9iLWNuLmNvbYIUZ29vZ2xlc2FuZGJveC1j\nbi5jb22CFiouZ29vZ2xlc2FuZGJveC1jbi5jb22CHiouc2FmZW51cC5nb29nbGVz\nYW5kYm94LWNuLmNvbYINKi5nc3RhdGljLmNvbYIUKi5tZXRyaWMuZ3N0YXRpYy5j\nb22CCiouZ3Z0MS5jb22CESouZ2NwY2RuLmd2dDEuY29tggoqLmd2dDIuY29tgg4q\nLmdjcC5ndnQyLmNvbYIQKi51cmwuZ29vZ2xlLmNvbYIWKi55b3V0dWJlLW5vY29v\na2llLmNvbYILKi55dGltZy5jb22CCmFpLmFuZHJvaWSCC2FuZHJvaWQuY29tgg0q\nLmFuZHJvaWQuY29tghMqLmZsYXNoLmFuZHJvaWQuY29tggRnLmNuggYqLmcuY26C\nBGcuY2+CBiouZy5jb4IGZ29vLmdsggp3d3cuZ29vLmdsghRnb29nbGUtYW5hbHl0\naWNzLmNvbYIWKi5nb29nbGUtYW5hbHl0aWNzLmNvbYIKZ29vZ2xlLmNvbYISZ29v\nZ2xlY29tbWVyY2UuY29tghQqLmdvb2dsZWNvbW1lcmNlLmNvbYIIZ2dwaHQuY26C\nCiouZ2dwaHQuY26CCnVyY2hpbi5jb22CDCoudXJjaGluLmNvbYIIeW91dHUuYmWC\nC3lvdXR1YmUuY29tgg0qLnlvdXR1YmUuY29tghFtdXNpYy55b3V0dWJlLmNvbYIT\nKi5tdXNpYy55b3V0dWJlLmNvbYIUeW91dHViZWVkdWNhdGlvbi5jb22CFioueW91\ndHViZWVkdWNhdGlvbi5jb22CD3lvdXR1YmVraWRzLmNvbYIRKi55b3V0dWJla2lk\ncy5jb22CBXl0LmJlggcqLnl0LmJlghphbmRyb2lkLmNsaWVudHMuZ29vZ2xlLmNv\nbYITKi5hbmRyb2lkLmdvb2dsZS5jboISKi5jaHJvbWUuZ29vZ2xlLmNughYqLmRl\ndmVsb3BlcnMuZ29vZ2xlLmNughUqLmFpc3R1ZGlvLmdvb2dsZS5jb20wEwYDVR0g\nBAwwCjAIBgZngQwBAgEwNgYDVR0fBC8wLTAroCmgJ4YlaHR0cDovL2MucGtpLmdv\nb2cvd3IyL29CRllZYWh6Z1ZJLmNybDCCAQMGCisGAQQB1nkCBAIEgfQEgfEA7wB2\nAN3cyjSV1+EWBeeVMvrHn/g9HFDf2wA6FBJ2Ciysu8gqAAABmOCZLrsAAAQDAEcw\nRQIhANNPUBzlKwZrDTNM8mWw1sWkjjk0F6nVWzz8knmUrQLcAiAccP+0kAyZbsYq\nIoT+3A8Ci2Q/9k2mYJAhAUwAsqpYfwB1AMz7D2qFcQll/pWbU87psnwi6YVcDZeN\ntql+VMD+TA2wAAABmOCZLlMAAAQDAEYwRAIgEJG41kfvvg6nN5Xcm7AuwKKDZOAX\nyo0tfOduoBOIRiACIBnTMiXgzVvYzrTNWjt5W+XWuIOONBSzItNaBur7TOTRMA0G\nCSqGSIb3DQEBCwUAA4IBAQB/kVGOzZzp6m5CuFlQXyRmUu7Tp1A1dHy+PlBen/LK\npGoU4uA0kOlq/SotEIaEsqJnk/jc9bDght7QyJS+OyW5E2BLyYB71fzXU5Ps7dBL\ncgt6Bmqk8V7djp/v6xK7+YaqQeGpqTRXxjDdL67IoxuSms12GIkuJTkSL6DI+G5K\nHsvoIYqnU6etQyGv9Zr6MIX/RtokjeacO14pDVfpDHAsJQ+lA/Z3BACQAIyEadMw\nvT9r/KOUp0qo2gBS222g7GCmXbzBvG5Tqgx1zHQeFiHVIhh11Y+WeI2ttRcOWroF\nczxQGPdoJzyBUHVE7e6QRFKYQzIWrlCcdlvW6elmDpwR\n-----END CERTIFICATE-----\nsubject=CN=*.google.com\nissuer=C=US, O=Google Trust Services, CN=WR2\n---\nNo client certificate CA names sent\nPeer signing digest: SHA256\nPeer signature type: ecdsa_secp256r1_sha256\nNegotiated TLS1.3 group: X25519MLKEM768\n---\nSSL handshake has read 7713 bytes and written 1632 bytes\nVerification: OK\n---\nNew, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384\nProtocol: TLSv1.3\nServer public key is 256 bit\nThis TLS version forbids renegotiation.\nCompression: NONE\nExpansion: NONE\nNo ALPN negotiated\nEarly data was not sent\nVerify return code: 0 (ok)\n---\n",
+  "dirb_error": "Command '['dirb', 'http://google.com', '-w', '-S', '-r']' timed out after 180 seconds"
+}

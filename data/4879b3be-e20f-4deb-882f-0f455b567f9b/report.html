@@ -1,0 +1,379 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Security Scan Report - zcoer.in</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+      line-height: 1.6; color: #333; background: #f8f9fa; padding: 20px;
+    }
+    .container {
+      max-width: 1000px; margin: 0 auto; background: white;
+      border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); overflow: hidden;
+    }
+    .header {
+      background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+      color: white; padding: 30px; text-align: center;
+    }
+    .header h1 { font-size: 2rem; margin-bottom: 10px; }
+    .target { font-size: 1.2rem; background: rgba(255,255,255,0.1);
+      padding: 8px 16px; border-radius: 20px; display: inline-block; margin: 10px 0; }
+    .meta { background: #e9ecef; padding: 15px 30px; font-size: 0.9rem;
+      color: #6c757d; display: flex; justify-content: space-between; flex-wrap: wrap; }
+    .content { padding: 30px; }
+    .section { margin-bottom: 30px; border: 1px solid #dee2e6;
+      border-radius: 8px; overflow: hidden; }
+    .section-header { background: #f8f9fa; padding: 15px 20px;
+      border-bottom: 1px solid #dee2e6; }
+    .section-header h2 { color: #495057; font-size: 1.3rem; }
+    .section-content { padding: 20px; }
+    .success { color: #28a745; font-weight: 600; }
+    .error { color: #dc3545; font-weight: 600; }
+    .warning { color: #ffc107; font-weight: 600; }
+    .dns-list { list-style: none; }
+    .dns-item { background: #e8f5e8; padding: 10px 15px; margin: 5px 0;
+      border-radius: 6px; border-left: 4px solid #28a745; }
+    .whois-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px; }
+    .whois-item { background: #f8f9fa; padding: 12px; border-radius: 6px;
+      border: 1px solid #dee2e6; }
+    .whois-label { font-size: 0.85rem; color: #6c757d; text-transform: uppercase;
+      letter-spacing: 0.5px; margin-bottom: 4px; }
+    .whois-value { font-weight: 600; color: #212529; }
+    .subdomain-list { list-style: none; }
+    .subdomain-item { background: #e3f2fd; padding: 10px 15px; margin: 5px 0;
+      border-radius: 6px; border-left: 4px solid #2196f3; }
+    .security-headers { margin-top: 15px; }
+    .header-item { padding: 8px 12px; margin: 5px 0; border-radius: 6px; }
+    .header-present { background: #d4edda; border-left: 4px solid #28a745; }
+    .header-missing { background: #fff3cd; border-left: 4px solid #ffc107; }
+    .ports-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px; }
+    .port-item { padding: 12px; border-radius: 6px; border: 1px solid #dee2e6; }
+    .port-open { background: #d4edda; border-color: #c3e6cb; }
+    .port-closed { background: #f8d7da; border-color: #f5c6cb; }
+    .port-number { font-size: 1.1rem; font-weight: 700; }
+    .port-service { color: #6c757d; font-size: 0.9rem; }
+    .error-box { background: #f8d7da; border: 1px solid #f5c6cb;
+      border-radius: 6px; padding: 15px; color: #721c24; }
+    .code-block { background: #f8f9fa; padding: 15px; border-radius: 6px; 
+      margin-top: 15px; font-family: monospace; font-size: 0.9rem; 
+      white-space: pre-wrap; max-height: 400px; overflow-y: auto; }
+    .footer { background: #f8f9fa; padding: 20px 30px; text-align: center;
+      color: #6c757d; font-size: 0.9rem; border-top: 1px solid #dee2e6; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🔍 Security Scan Report</h1>
+      <div class="target">zcoer.in</div>
+    </div>
+    
+    <div class="meta">
+      <div><strong>Job ID:</strong> 4879b3be-e20f-4deb-882f-0f455b567f9b</div>
+      <div><strong>Generated:</strong> Thu Sep 18 06:54:51 2025</div>
+      <div><strong>Scanner:</strong> WebScanner Pro</div>
+    </div>
+
+    <div class="content">
+      <!-- DNS Section -->
+      <div class="section">
+        <div class="section-header">
+          <h2>🌐 DNS Resolution</h2>
+        </div>
+        <div class="section-content">
+          
+            <div class="success">✅ DNS Resolution Successful</div>
+            <ul class="dns-list">
+              
+                <li class="dns-item">
+                  <strong>IP Address:</strong> 45.80.180.189
+                </li>
+              
+            </ul>
+          
+        </div>
+      </div>
+
+      <!-- WHOIS Section -->
+      <div class="section">
+        <div class="section-header">
+          <h2>📋 WHOIS Information</h2>
+        </div>
+        <div class="section-content">
+          
+            <div class="success">✅ WHOIS Data Available</div>
+            <div class="whois-grid">
+              
+                <div class="whois-item">
+                  <div class="whois-label">Domain Name</div>
+                  <div class="whois-value">zcoer.in</div>
+                </div>
+              
+              
+                <div class="whois-item">
+                  <div class="whois-label">Registrar</div>
+                  <div class="whois-value">GoDaddy</div>
+                </div>
+              
+              
+              
+                <div class="whois-item">
+                  <div class="whois-label">Country</div>
+                  <div class="whois-value">IN</div>
+                </div>
+              
+              
+                <div class="whois-item">
+                  <div class="whois-label">Created</div>
+                  <div class="whois-value">2016-01-29 14:41:58.904000</div>
+                </div>
+              
+              
+                <div class="whois-item">
+                  <div class="whois-label">Expires</div>
+                  <div class="whois-value">2026-01-29 14:41:58.904000</div>
+                </div>
+              
+            </div>
+          
+        </div>
+      </div>
+
+      <!-- Subdomains Section -->
+      <div class="section">
+        <div class="section-header">
+          <h2>🌍 Subdomain Enumeration</h2>
+        </div>
+        <div class="section-content">
+          
+            <div class="success">✅ Found 2 Subdomains</div>
+            <ul class="subdomain-list">
+              
+                <li class="subdomain-item">
+                  <strong>www.zcoer.in:</strong> 45.80.180.189
+                </li>
+              
+                <li class="subdomain-item">
+                  <strong>ftp.zcoer.in:</strong> 45.80.180.189
+                </li>
+              
+            </ul>
+          
+        </div>
+      </div>
+
+      <!-- HTTP Headers Section -->
+      <div class="section">
+        <div class="section-header">
+          <h2>📄 HTTP Headers Analysis</h2>
+        </div>
+        <div class="section-content">
+          
+            <div class="success">✅ HTTP Headers Retrieved</div>
+            
+              <div class="security-headers">
+                <h4>Security Headers Analysis:</h4>
+                
+                  <div class="header-item header-missing">
+                    <strong>X-FRAME-OPTIONS:</strong> 
+                    ⚠️ Missing
+                  </div>
+                
+                  <div class="header-item header-missing">
+                    <strong>X-XSS-PROTECTION:</strong> 
+                    ⚠️ Missing
+                  </div>
+                
+                  <div class="header-item header-missing">
+                    <strong>X-CONTENT-TYPE-OPTIONS:</strong> 
+                    ⚠️ Missing
+                  </div>
+                
+                  <div class="header-item header-missing">
+                    <strong>STRICT-TRANSPORT-SECURITY:</strong> 
+                    ⚠️ Missing
+                  </div>
+                
+                  <div class="header-item header-present">
+                    <strong>CONTENT-SECURITY-POLICY:</strong> 
+                    ✅ Present
+                  </div>
+                
+              </div>
+            
+            <div class="code-block">HTTP/1.1 301 Moved Permanently
+Connection: Keep-Alive
+Keep-Alive: timeout=5, max=100
+Date: Thu, 18 Sep 2025 06:43:30 GMT
+Server: LiteSpeed
+Location: https://zcoer.in/
+platform: hostinger
+panel: hpanel
+Content-Security-Policy: upgrade-insecure-requests
+
+</div>
+          
+        </div>
+      </div>
+
+      <!-- SSL Certificate Section -->
+      <div class="section">
+        <div class="section-header">
+          <h2>🔒 SSL Certificate Analysis</h2>
+        </div>
+        <div class="section-content">
+          
+            <div class="success">✅ SSL Certificate Retrieved</div>
+            <div class="code-block">CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:CN=zcoer.in
+   i:C=US, O=Let's Encrypt, CN=R11
+   a:PKEY: RSA, 4096 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Jul 22 07:31:34 2025 GMT; NotAfter: Oct 20 07:31:33 2025 GMT
+ 1 s:C=US, O=Let's Encrypt, CN=R11
+   i:C=US, O=Internet Security Research Group, CN=ISRG Root X1
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Mar 13 00:00:00 2024 GMT; NotAfter: Mar 12 23:59:59 2027 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+MIIF+DCCBOCgAwIBAgISBTCwArjRzpbUWcIK64Y+OBckMA0GCSqGSIb3DQEBCwUA
+MDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQD
+EwNSMTEwHhcNMjUwNzIyMDczMTM0WhcNMjUxMDIwMDczMTMzWjATMREwDwYDVQQD
+Ewh6Y29lci5pbjCCAiIwDQYJKoZIhvcNAQEBBQADggIPADCCAgoCggIBALclQeWA
+q7dej66MRFzO03XTKfPkOSJj99LJN1I2Moh+qPWa81Q7bxtvAz9VGSPjpPRIfZsl
+FXWPPCHR9esXCHERNPaYRxku0cgIYyUvAKLRqP7TeFUy7K1xlDc6HPTINLClkkWF
+Jd43Rmj1Qdfjqdl7pvV7orVL266aFK8jxkip1frM746S7LlDCHAQ+pfIq832O3FJ
+nOxTTDx2ASBg7tOla07gGkn7yafGyVrsRtHp4iY7CQ3bpZmcZJTETZghJjWmHM0S
+/+d9GyHRrFCPTgWByK8QnK/GeOMc35rQXLUSMyvVxdBSSUX9J3Vu167LY7vRDNaT
+3OUJvRsUaUjI1vs+aoRPKfv/jryInMeqaDYyN7sfXPg6D0w7orP063gmKmrDqjf+
+FLm8Rsn7z1f2XCddMNqTXfy0vjpn52r23bIN2j0m5ZbG+kheTC784vuqbnDbdBNS
+cI2geiRQp5xz/mq6KzAQNDa+JcK6IjZ0Nm7DOruOSHNbfrj280hUKsoUWnh7lMt/
+xTQGq1w7aqVQaMHCxRIsh7jIUvUatuIvZ9OX5s1Jes6cZs4pLvflLhUqhLUGPdRv
+khYWY1DyVQCvODapf4DNJrheCbIfwdhtot4D8C9tLjQnrTvn5WlJHRn4DX7dKzeJ
+edbnEhCd3uoIULn7M3Bxm/gUlC0cJzPagZ6dAgMBAAGjggIkMIICIDAOBgNVHQ8B
+Af8EBAMCBaAwHQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMAwGA1UdEwEB
+/wQCMAAwHQYDVR0OBBYEFNDQAqCrfRDoB3f5azJIAqH+H43LMB8GA1UdIwQYMBaA
+FMXPRqTq9MPAemyVxC2wXpIvJuO5MDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcw
+AoYXaHR0cDovL3IxMS5pLmxlbmNyLm9yZy8wIQYDVR0RBBowGIIMd3d3Lnpjb2Vy
+Lmluggh6Y29lci5pbjATBgNVHSAEDDAKMAgGBmeBDAECATAuBgNVHR8EJzAlMCOg
+IaAfhh1odHRwOi8vcjExLmMubGVuY3Iub3JnLzM3LmNybDCCAQIGCisGAQQB1nkC
+BAIEgfMEgfAA7gB1AA3h8jAr0w3BQGISCepVLvxHdHyx1+kw7w5CHrR+Tqo0AAAB
+mDFBEg4AAAQDAEYwRAIgPfpVHIQAYnCqM7Ww2/dT5ysip7sdzkOEmg9gTN8dqrMC
+IGjjKZc5KDLhEotqgtwqpxK2k7DydyOub4SJf9JffHAjAHUA3dzKNJXX4RYF55Uy
++sef+D0cUN/bADoUEnYKLKy7yCoAAAGYMUESkQAABAMARjBEAiAPoW2CPqHxouUs
+sfCiLw2UPINdULQ50qgB8auiHHJYgQIgW4nuAhSJJdWGVla3+QUX3aTbcyjc4zsX
+RlE1B4txZKIwDQYJKoZIhvcNAQELBQADggEBAIgES0NckqBbaO5cZ1w2B1OCAkCS
+RyFabtqOVGhWGrjKCEs1fC9/vNr/CYUdAsbi6EqbJn5fBe449ZTTaXA1N5XScqS8
+WQFo428/t8tNWL8SbHjtrFPw76cg6tEUVMWxKB4d5ab+/AsOokHIZQD5AWkblu3R
+2IL1jCaXyNP6+u6TBwvyFQsJnRkRsTOq6fx8nLXHiX61Zsa06Whpzd6zmBN+iq1q
+UDuPK1xtuejbGkvlRQZXbJZWkADZDKrlQTmd1TWhbeAs+L51UMnpms/ay9f+EiD0
+iEGwJXnmIAwgYTedNm56Cd68X+tPP3wiufOq6SlbUhUCLGPTMCZYciB4t/E=
+-----END CERTIFICATE-----
+subject=CN=zcoer.in
+issuer=C=US, O=Let's Encrypt, CN=R11
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: rsa_pss_rsae_sha256
+Peer Temp Key: X25519, 253 bits
+---
+SSL handshake has read 3573 bytes and written 1630 bytes
+Verification: OK
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Server public key is 4096 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 0 (ok)
+---
+</div>
+          
+        </div>
+      </div>
+
+      <!-- Directory Scan Section -->
+      <div class="section">
+        <div class="section-header">
+          <h2>📁 Directory Enumeration</h2>
+        </div>
+        <div class="section-content">
+          
+            <div class="error-box">
+              <div class="error">❌ Directory Scan Failed</div>
+              
+                <div style="margin-top: 10px;">Command '['dirb', 'http://zcoer.in', '-w', '-S', '-r']' timed out after 180 seconds</div>
+              
+            </div>
+          
+        </div>
+      </div>
+
+      <!-- Vulnerability Scan Section -->
+      <div class="section">
+        <div class="section-header">
+          <h2>🔍 Web Vulnerability Scan (Nikto)</h2>
+        </div>
+        <div class="section-content">
+          
+            <div class="success">✅ Nikto Scan Completed</div>
+            <div class="code-block">- Nikto v2.5.0
+---------------------------------------------------------------------------
++ Target IP:          45.80.180.189
++ Target Hostname:    zcoer.in
++ Target Port:        80
++ Start Time:         2025-09-18 06:46:47 (GMT0)
+---------------------------------------------------------------------------
++ Server: LiteSpeed
++ Multiple IPs found: 45.80.180.189, 64:ff9b::2d50:b4bd
++ /: Uncommon header(s) 'platform' found, with contents: hostinger.
++ /: Uncommon header(s) 'panel' found, with contents: hpanel.
++ Root page / redirects to: https://zcoer.in/
++ /images: Server may leak inodes via ETags, header found with file /images, inode: 119f, size: 68074818, mtime: 816254f25f7d899;;;. See: http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2003-1418
++ /: Suggested security header missing: x-content-type-options. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options
++ /: Suggested security header missing: strict-transport-security. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security
++ /: Suggested security header missing: permissions-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy
++ /: Suggested security header missing: referrer-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy
++ Scan terminated: 0 error(s) and 7 item(s) reported on remote host
++ End Time:           2025-09-18 06:51:49 (GMT0) (302 seconds)
+---------------------------------------------------------------------------
++ 1 host(s) tested
+</div>
+          
+        </div>
+      </div>
+
+      <!-- Port Scan Section -->
+      <div class="section">
+        <div class="section-header">
+          <h2>🔌 Port Scan Results (Nmap)</h2>
+        </div>
+        <div class="section-content">
+          
+            
+            
+              
+              
+            
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>🔒 This scan was performed using WebScanner Pro</div>
+      <div style="margin-top: 5px;">Only scan systems you own or have explicit permission to test</div>
+      <div style="margin-top: 5px;">Report generated on Thu Sep 18 06:54:51 2025</div>
+    </div>
+  </div>
+</body>
+</html>

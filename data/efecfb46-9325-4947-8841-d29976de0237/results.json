@@ -1,0 +1,51 @@
+{
+  "dns": [
+    "18.215.192.30",
+    "13.222.46.84",
+    "52.71.132.100",
+    "54.227.118.219",
+    "34.238.12.187",
+    "54.166.11.78"
+  ],
+  "whois": {
+    "domain_name": "httpbin.org",
+    "registrar": "Amazon Registrar, Inc.",
+    "registrar_url": "['http://registrar.amazon.com', 'https://registrar.amazon.com']",
+    "creation_date": "2011-06-12 21:57:10",
+    "expiration_date": "2026-06-12 21:57:10",
+    "days_until_expiration": 268,
+    "expiration_status": "Active",
+    "updated_date": "2025-05-13 21:58:18",
+    "organization": "Identity Protection Service",
+    "country": "GB",
+    "state": "Middlesex",
+    "city": "['REDACTED', 'Hayes']",
+    "address": "['REDACTED', 'PO Box 786']",
+    "name_servers": "['ns-1053.awsdns-03.org', 'ns-1555.awsdns-02.co.uk', 'ns-173.awsdns-21.com', 'ns-884.awsdns-46.net']",
+    "status": "['clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited', 'clientTransferProhibited https://icann.org/epp#clientTransferProhibited', 'clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited']",
+    "dnssec": "unsigned",
+    "emails": "['trustandsafety@support.aws.com', '303b17eb-0ed6-4111-bf47-00a0783d45dd@identity-protect.org']"
+  },
+  "subdomains": [
+    {
+      "subdomain": "www.httpbin.org",
+      "ips": [
+        "54.166.11.78",
+        "54.227.118.219",
+        "18.215.192.30",
+        "13.222.46.84",
+        "52.71.132.100",
+        "34.238.12.187"
+      ]
+    }
+  ],
+  "headers": "HTTP/1.1 200 OK\nDate: Wed, 17 Sep 2025 07:12:27 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 9593\nConnection: keep-alive\nServer: gunicorn/19.9.0\nAccess-Control-Allow-Origin: *\nAccess-Control-Allow-Credentials: true\n\n",
+  "security_headers": {
+    "x-frame-options": false,
+    "x-xss-protection": false,
+    "x-content-type-options": false,
+    "strict-transport-security": false,
+    "content-security-policy": false
+  },
+  "ssl": "CONNECTED(00000003)\n---\nCertificate chain\n 0 s:CN=httpbin.org\n   i:C=US, O=Amazon, CN=Amazon RSA 2048 M03\n   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption\n   v:NotBefore: Jul 20 00:00:00 2025 GMT; NotAfter: Aug 17 23:59:59 2026 GMT\n 1 s:C=US, O=Amazon, CN=Amazon RSA 2048 M03\n   i:C=US, O=Amazon, CN=Amazon Root CA 1\n   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption\n   v:NotBefore: Aug 23 22:26:04 2022 GMT; NotAfter: Aug 23 22:26:04 2030 GMT\n 2 s:C=US, O=Amazon, CN=Amazon Root CA 1\n   i:C=US, ST=Arizona, L=Scottsdale, O=Starfield Technologies, Inc., CN=Starfield Services Root Certificate Authority - G2\n   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption\n   v:NotBefore: May 25 12:00:00 2015 GMT; NotAfter: Dec 31 01:00:00 2037 GMT\n---\nServer certificate\n-----BEGIN CERTIFICATE-----\nMIIFxzCCBK+gAwIBAgIQDiVY1JJyjpwBqNre3AXRPTANBgkqhkiG9w0BAQsFADA8\nMQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRwwGgYDVQQDExNBbWF6b24g\nUlNBIDIwNDggTTAzMB4XDTI1MDcyMDAwMDAwMFoXDTI2MDgxNzIzNTk1OVowFjEU\nMBIGA1UEAxMLaHR0cGJpbi5vcmcwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEK\nAoIBAQCcH0ok1QTzBJkqo+rrvWdCibAbdOXiv78XmyQy/8sMENwJTfMLt8fNgzwp\nLenWlcJBEvcdzFBXqtP7UW29TVVSAIuqGuK651lMhoDsd4/GaQllsFMdgparkpeX\nmovqkXEMicyrvB4B6U1Eum2WEfJZ2TUh9S0Joa/sr9AYr0mCP7BVunfPt6n0cQdI\ntBXgrqc6UqvaO9GWRrVjo1Ai1OCYRaq8Fd6+b2WsLUDbAsPqp/UteZj7DsgbWuEO\nkOt3FIfjjMDb6oNuUdouscdJ3898/CTY2TYbf1gmYd/f7+9vx/Hzw/xLSZzI7ld0\nCvD7DA3fUEA/KW7GjP2JqogPZYkXAgMBAAGjggLpMIIC5TAfBgNVHSMEGDAWgBRV\n2Rhf0hzMAeFYtL6r2VVCAdcuAjAdBgNVHQ4EFgQU+ioieldSUDHJdUY69z0jY81B\nOrwwJQYDVR0RBB4wHIILaHR0cGJpbi5vcmeCDSouaHR0cGJpbi5vcmcwEwYDVR0g\nBAwwCjAIBgZngQwBAgEwDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUF\nBwMBMDsGA1UdHwQ0MDIwMKAuoCyGKmh0dHA6Ly9jcmwucjJtMDMuYW1hem9udHJ1\nc3QuY29tL3IybTAzLmNybDB1BggrBgEFBQcBAQRpMGcwLQYIKwYBBQUHMAGGIWh0\ndHA6Ly9vY3NwLnIybTAzLmFtYXpvbnRydXN0LmNvbTA2BggrBgEFBQcwAoYqaHR0\ncDovL2NydC5yMm0wMy5hbWF6b250cnVzdC5jb20vcjJtMDMuY2VyMAwGA1UdEwEB\n/wQCMAAwggF+BgorBgEEAdZ5AgQCBIIBbgSCAWoBaAB2ANgJVTuUT3r/yBYZb5RP\nhauw+Pxeh1UmDxXRLnK7RUsUAAABmCXg2gAAAAQDAEcwRQIgI8UPmxMjJeIZZTiq\nK2gNIKtXv32y8+ehIV5tqMjTvAYCIQCMC82DGumDMCcht971NQ2ypa6It+wcEsA2\n+ImmUxdnWQB2AMIxfldFGaNF7n843rKQQevHwiFaIr9/1bWtdprZDlLNAAABmCXg\n2fAAAAQDAEcwRQIhAPDm9pqy0Fi+rjzfhVkyfxjeC0BpGzJSCCZWHBGpqlTKAiB4\nH5+u62XBpMlOU7yWFghstZ4Flllw/QXeF7yCVqO/sgB2AJROQ4f67MHvgfMZJCao\nGGUBx9NfOAIBP3JnfVU3LhnYAAABmCXg2f8AAAQDAEcwRQIgdNyG1N2uMHo6Cu6b\n1Siv++SBDwc6eox4IAPohCRnOakCIQD3FhAaEU23/0a9QX2PzPpL0tpGqTahsbRa\nmvDHIat3aDANBgkqhkiG9w0BAQsFAAOCAQEADgsH5oeHeTXSXdLdhvG77wY9kK/F\nk5Aa+E6Ws1K8PAPNj11HD/kut10K8XLlrVCL7aSgyxQkMmKcvy1PWsoG4aSVNL2b\nkP0zBHGKGpqbScfpxmmOrqTQzWVEeJ3YLDlmp6XajqsD5lJ41YUfTpzOv4/s6wqW\nQWlZJY6rJncryiCEv3m9Y5VRQZk4GjMoN+AiLBaA07esT13MceAby2zW63J7fGot\nV/d7DrfkH5jHU6j6Pl5VV6SHn6IidHq/cb00SjwgVnuDh6QR+Tn0DscGc2Gwn1B9\n2bZQ4lj3QED20nEQlrM5HDV6HiWCkgCQlU5i08cn6g6nBtV/FSQev0Xmnw==\n-----END CERTIFICATE-----\nsubject=CN=httpbin.org\nissuer=C=US, O=Amazon, CN=Amazon RSA 2048 M03\n---\nNo client certificate CA names sent\nPeer signing digest: SHA256\nPeer signature type: rsa_pkcs1_sha256\nPeer Temp Key: ECDH, prime256v1, 256 bits\n---\nSSL handshake has read 4455 bytes and written 1679 bytes\nVerification: OK\n---\nNew, TLSv1.2, Cipher is ECDHE-RSA-AES128-GCM-SHA256\nProtocol: TLSv1.2\nServer public key is 2048 bit\nSecure Renegotiation IS supported\nCompression: NONE\nExpansion: NONE\nNo ALPN negotiated\nSSL-Session:\n    Protocol  : TLSv1.2\n    Cipher    : ECDHE-RSA-AES128-GCM-SHA256\n    Session-ID: 67AEB5553E3103D9070FAA31A14946C947DD9304365F50C8B1546A278E12C4F6\n    Session-ID-ctx: \n    Master-Key: AE3EBC303EA9FAC647FD2EAA42E6F06207AC973C9A7F4C419BD9413C1A160E6BB73056140CBEC38B7F1DAC98B72911A7\n    PSK identity: None\n    PSK identity hint: None\n    SRP username: None\n    TLS session ticket lifetime hint: 86400 (seconds)\n    TLS session ticket:\n    0000 - 01 01 34 66 dc 5a c0 86-5a a0 f3 42 2c 12 bd dd   ..4f.Z..Z..B,...\n    0010 - 4b e2 9f 99 29 9d 7e bf-5a c4 1b 8a 57 88 d5 f7   K...).~.Z...W...\n    0020 - ad d2 34 1e 55 1d 58 10-b9 56 77 d5 6b 9c fc 74   ..4.U.X..Vw.k..t\n    0030 - 4b d4 8e 6e fa 87 40 61-a6 83 97 93 52 73 4e fd   K..n..@a....RsN.\n    0040 - 24 85 74 30 a7 3c 3e f3-3f 6c 10 2d 4c 48 f3 21   $.t0.<>.?l.-LH.!\n    0050 - b5 f1 31 51 de 8f 98 0d-73 c8 a4 8b 64 33 13 a1   ..1Q....s...d3..\n    0060 - 2a a1 c4 e5 1e 7c e4 8d-d3 62 e8 82 a0 b5 c9 83   *....|...b......\n    0070 - 65 f1 a5 16 37 11 1f b4-d3 a8 78 1b ba 20 9a 9e   e...7.....x.. ..\n    0080 - a8 d0 2b 7b e0 f5 14 34-22 ff                     ..+{...4\".\n\n    Start Time: 1758093150\n    Timeout   : 7200 (sec)\n    Verify return code: 0 (ok)\n    Extended master secret: yes\n---\n"
+}

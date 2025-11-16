@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+python-nmap
+dnspython
+python-whois
+Jinja2

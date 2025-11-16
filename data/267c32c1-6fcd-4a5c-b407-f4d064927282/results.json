@@ -1,0 +1,53 @@
+{
+  "dns": [
+    "52.71.132.100",
+    "34.238.12.187",
+    "13.222.46.84",
+    "54.227.118.219",
+    "18.215.192.30",
+    "54.166.11.78"
+  ],
+  "whois": {
+    "domain_name": "httpbin.org",
+    "registrar": "Amazon Registrar, Inc.",
+    "registrar_url": "['http://registrar.amazon.com', 'https://registrar.amazon.com']",
+    "creation_date": "2011-06-12 21:57:10",
+    "expiration_date": "2026-06-12 21:57:10",
+    "days_until_expiration": 268,
+    "expiration_status": "Active",
+    "updated_date": "2025-05-13 21:58:18",
+    "organization": "Identity Protection Service",
+    "country": "GB",
+    "state": "Middlesex",
+    "city": "['REDACTED', 'Hayes']",
+    "address": "['REDACTED', 'PO Box 786']",
+    "name_servers": "['ns-1053.awsdns-03.org', 'ns-1555.awsdns-02.co.uk', 'ns-173.awsdns-21.com', 'ns-884.awsdns-46.net']",
+    "status": "['clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited', 'clientTransferProhibited https://icann.org/epp#clientTransferProhibited', 'clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited']",
+    "dnssec": "unsigned",
+    "emails": "['trustandsafety@support.aws.com', '303b17eb-0ed6-4111-bf47-00a0783d45dd@identity-protect.org']"
+  },
+  "subdomains": [
+    {
+      "subdomain": "www.httpbin.org",
+      "ips": [
+        "13.222.46.84",
+        "34.238.12.187",
+        "54.227.118.219",
+        "52.71.132.100",
+        "54.166.11.78",
+        "18.215.192.30"
+      ]
+    }
+  ],
+  "headers": "HTTP/1.1 200 OK\nDate: Wed, 17 Sep 2025 07:01:22 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 9593\nConnection: keep-alive\nServer: gunicorn/19.9.0\nAccess-Control-Allow-Origin: *\nAccess-Control-Allow-Credentials: true\n\n",
+  "security_headers": {
+    "x-frame-options": false,
+    "x-xss-protection": false,
+    "x-content-type-options": false,
+    "strict-transport-security": false,
+    "content-security-policy": false
+  },
+  "ssl": "CONNECTED(00000003)\n---\nCertificate chain\n 0 s:CN=httpbin.org\n   i:C=US, O=Amazon, CN=Amazon RSA 2048 M03\n   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption\n   v:NotBefore: Jul 20 00:00:00 2025 GMT; NotAfter: Aug 17 23:59:59 2026 GMT\n 1 s:C=US, O=Amazon, CN=Amazon RSA 2048 M03\n   i:C=US, O=Amazon, CN=Amazon Root CA 1\n   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption\n   v:NotBefore: Aug 23 22:26:04 2022 GMT; NotAfter: Aug 23 22:26:04 2030 GMT\n 2 s:C=US, O=Amazon, CN=Amazon Root CA 1\n   i:C=US, ST=Arizona, L=Scottsdale, O=Starfield Technologies, Inc., CN=Starfield Services Root Certificate Authority - G2\n   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption\n   v:NotBefore: May 25 12:00:00 2015 GMT; NotAfter: Dec 31 01:00:00 2037 GMT\n---\nServer certificate\n-----BEGIN CERTIFICATE-----\nMIIFxzCCBK+gAwIBAgIQDiVY1JJyjpwBqNre3AXRPTANBgkqhkiG9w0BAQsFADA8\nMQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRwwGgYDVQQDExNBbWF6b24g\nUlNBIDIwNDggTTAzMB4XDTI1MDcyMDAwMDAwMFoXDTI2MDgxNzIzNTk1OVowFjEU\nMBIGA1UEAxMLaHR0cGJpbi5vcmcwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEK\nAoIBAQCcH0ok1QTzBJkqo+rrvWdCibAbdOXiv78XmyQy/8sMENwJTfMLt8fNgzwp\nLenWlcJBEvcdzFBXqtP7UW29TVVSAIuqGuK651lMhoDsd4/GaQllsFMdgparkpeX\nmovqkXEMicyrvB4B6U1Eum2WEfJZ2TUh9S0Joa/sr9AYr0mCP7BVunfPt6n0cQdI\ntBXgrqc6UqvaO9GWRrVjo1Ai1OCYRaq8Fd6+b2WsLUDbAsPqp/UteZj7DsgbWuEO\nkOt3FIfjjMDb6oNuUdouscdJ3898/CTY2TYbf1gmYd/f7+9vx/Hzw/xLSZzI7ld0\nCvD7DA3fUEA/KW7GjP2JqogPZYkXAgMBAAGjggLpMIIC5TAfBgNVHSMEGDAWgBRV\n2Rhf0hzMAeFYtL6r2VVCAdcuAjAdBgNVHQ4EFgQU+ioieldSUDHJdUY69z0jY81B\nOrwwJQYDVR0RBB4wHIILaHR0cGJpbi5vcmeCDSouaHR0cGJpbi5vcmcwEwYDVR0g\nBAwwCjAIBgZngQwBAgEwDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUF\nBwMBMDsGA1UdHwQ0MDIwMKAuoCyGKmh0dHA6Ly9jcmwucjJtMDMuYW1hem9udHJ1\nc3QuY29tL3IybTAzLmNybDB1BggrBgEFBQcBAQRpMGcwLQYIKwYBBQUHMAGGIWh0\ndHA6Ly9vY3NwLnIybTAzLmFtYXpvbnRydXN0LmNvbTA2BggrBgEFBQcwAoYqaHR0\ncDovL2NydC5yMm0wMy5hbWF6b250cnVzdC5jb20vcjJtMDMuY2VyMAwGA1UdEwEB\n/wQCMAAwggF+BgorBgEEAdZ5AgQCBIIBbgSCAWoBaAB2ANgJVTuUT3r/yBYZb5RP\nhauw+Pxeh1UmDxXRLnK7RUsUAAABmCXg2gAAAAQDAEcwRQIgI8UPmxMjJeIZZTiq\nK2gNIKtXv32y8+ehIV5tqMjTvAYCIQCMC82DGumDMCcht971NQ2ypa6It+wcEsA2\n+ImmUxdnWQB2AMIxfldFGaNF7n843rKQQevHwiFaIr9/1bWtdprZDlLNAAABmCXg\n2fAAAAQDAEcwRQIhAPDm9pqy0Fi+rjzfhVkyfxjeC0BpGzJSCCZWHBGpqlTKAiB4\nH5+u62XBpMlOU7yWFghstZ4Flllw/QXeF7yCVqO/sgB2AJROQ4f67MHvgfMZJCao\nGGUBx9NfOAIBP3JnfVU3LhnYAAABmCXg2f8AAAQDAEcwRQIgdNyG1N2uMHo6Cu6b\n1Siv++SBDwc6eox4IAPohCRnOakCIQD3FhAaEU23/0a9QX2PzPpL0tpGqTahsbRa\nmvDHIat3aDANBgkqhkiG9w0BAQsFAAOCAQEADgsH5oeHeTXSXdLdhvG77wY9kK/F\nk5Aa+E6Ws1K8PAPNj11HD/kut10K8XLlrVCL7aSgyxQkMmKcvy1PWsoG4aSVNL2b\nkP0zBHGKGpqbScfpxmmOrqTQzWVEeJ3YLDlmp6XajqsD5lJ41YUfTpzOv4/s6wqW\nQWlZJY6rJncryiCEv3m9Y5VRQZk4GjMoN+AiLBaA07esT13MceAby2zW63J7fGot\nV/d7DrfkH5jHU6j6Pl5VV6SHn6IidHq/cb00SjwgVnuDh6QR+Tn0DscGc2Gwn1B9\n2bZQ4lj3QED20nEQlrM5HDV6HiWCkgCQlU5i08cn6g6nBtV/FSQev0Xmnw==\n-----END CERTIFICATE-----\nsubject=CN=httpbin.org\nissuer=C=US, O=Amazon, CN=Amazon RSA 2048 M03\n---\nNo client certificate CA names sent\nPeer signing digest: SHA256\nPeer signature type: rsa_pkcs1_sha256\nPeer Temp Key: ECDH, prime256v1, 256 bits\n---\nSSL handshake has read 4455 bytes and written 1679 bytes\nVerification: OK\n---\nNew, TLSv1.2, Cipher is ECDHE-RSA-AES128-GCM-SHA256\nProtocol: TLSv1.2\nServer public key is 2048 bit\nSecure Renegotiation IS supported\nCompression: NONE\nExpansion: NONE\nNo ALPN negotiated\nSSL-Session:\n    Protocol  : TLSv1.2\n    Cipher    : ECDHE-RSA-AES128-GCM-SHA256\n    Session-ID: 3B12C5BE477F02DBA44CC50CCDB03188BADECD6C2C52C6D15D85479BAD1A231D\n    Session-ID-ctx: \n    Master-Key: F7184CBECA12B0ACD1828CF2CBB539DF1A5E1655FB269CD7ED594E956A3340A7BFA0DDC7F8140F90AC1B7760A3A0E121\n    PSK identity: None\n    PSK identity hint: None\n    SRP username: None\n    TLS session ticket lifetime hint: 86400 (seconds)\n    TLS session ticket:\n    0000 - 01 38 a3 bc d1 47 72 11-5c d2 64 ab 1e b5 6f 3d   .8...Gr.\\.d...o=\n    0010 - 8c 05 18 c3 a0 f6 50 19-9a 6c 60 89 73 b3 42 85   ......P..l`.s.B.\n    0020 - 5c 41 53 37 8b 7d f9 4e-08 b3 d2 05 17 9f 30 be   \\AS7.}.N......0.\n    0030 - 9d 06 c9 7b f2 58 4a 58-15 f5 88 c1 c0 f8 a1 a7   ...{.XJX........\n    0040 - 90 93 b6 4a 42 42 63 91-f6 ec af 70 33 97 44 53   ...JBBc....p3.DS\n    0050 - fb 88 f5 cc 97 10 f0 a5-03 5c ba c8 55 c0 85 34   .........\\..U..4\n    0060 - 6f 12 aa 87 c7 e6 bf 7c-a1 dd b5 20 c3 a8 3c ca   o......|... ..<.\n    0070 - 8c 61 47 1a 30 d3 a4 0e-2c d8 fd 2b 90 a1 6a 16   .aG.0...,..+..j.\n    0080 - 04 1b 43 e8 a5 08 a7 9d-50 32                     ..C.....P2\n\n    Start Time: 1758092484\n    Timeout   : 7200 (sec)\n    Verify return code: 0 (ok)\n    Extended master secret: yes\n---\n",
+  "dirb_error": "Command '['dirb', 'http://httpbin.org', '-w', '-S', '-r']' timed out after 180 seconds",
+  "nikto": "- Nikto v2.5.0\n---------------------------------------------------------------------------\n+ Target IP:          34.238.12.187\n+ Target Hostname:    httpbin.org\n+ Target Port:        80\n+ Start Time:         2025-09-17 07:04:39 (GMT0)\n---------------------------------------------------------------------------\n+ Server: gunicorn/19.9.0\n+ Multiple IPs found: 34.238.12.187, 54.166.11.78, 13.222.46.84, 54.227.118.219, 52.71.132.100, 18.215.192.30, 64:ff9b::12d7:c01e, 64:ff9b::36e3:76db, 64:ff9b::22ee:cbb, 64:ff9b::3447:8464, 64:ff9b::dde:2e54, 64:ff9b::36a6:b4e\n+ /: Retrieved access-control-allow-origin header: *.\n+ /: The X-Content-Type-Options header is not set. This could allow the user agent to render the content of the site in a different fashion to the MIME type. See: https://www.netsparker.com/web-vulnerability-scanner/vulnerabilities/missing-content-type-header/\n+ Scan terminated: 0 error(s) and 2 item(s) reported on remote host\n+ End Time:           2025-09-17 07:09:42 (GMT0) (303 seconds)\n---------------------------------------------------------------------------\n+ 1 host(s) tested\n"
+}
